@@ -1,0 +1,1 @@
+{ "version": "0.0.1", "configurations": [ { "name": "tictactoe", "runtimeExecutable": "node", "runtimeArgs": ["web/serve.mjs", "5180"], "port": 5180 } ] }
